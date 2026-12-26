@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Sahi Daam: one-page summary</title>
+<style>
+  @font-face { font-family: News; src: url(../src/fonts/newsreader-display.woff2) format('woff2'); font-weight: 200 800; }
+  @font-face { font-family: Naskh; src: url(../node_modules/@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2) format('woff2'); font-weight: 400 700; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 210mm; min-height: 296mm; margin: auto; padding: 13mm 15mm 10mm; background: #fff; color: #132e26; font: 9.6pt/1.45 'Segoe UI', Arial, sans-serif; }
+  header { display: flex; justify-content: space-between; align-items: end; border-bottom: 2pt solid #b28b47; padding-bottom: 3mm; }
+  h1 { font: 500 29pt/1 News, Georgia, serif; letter-spacing: -0.01em; }
+  h1 span, .ur { font-family: Naskh, 'Segoe UI', serif; }
+  h1 span { font-size: 23pt; margin-left: 3mm; }
+  header p { text-align: right; font-size: 8.8pt; color: #44584f; }
+  h2 { font: 600 12.5pt/1.2 News, Georgia, serif; margin: 4mm 0 1.2mm; }
+  .plan { font: 500 15pt/1.3 News, Georgia, serif; margin-top: 4mm; }
+  .plan + p { font-size: 8.4pt; color: #9c341f; margin-top: 1mm; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 9mm; }
+  .slip { border: 0.8pt solid #132e26; padding: 3mm 4mm; margin-top: 4mm; clip-path: polygon(0 0, calc(100% - 7mm) 0, 100% 7mm, 100% 100%, 0 100%); background: #faf7ed; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slip div { display: flex; justify-content: space-between; align-items: baseline; padding: 1.1mm 3mm 1.1mm 0; }
+  .slip b { font: 500 16pt/1.1 News, Georgia, serif; }
+  .slip .rule { border-top: 1.5pt solid #b28b47; }
+  .slip .gap b { font-size: 21pt; color: #9c341f; }
+  ul { padding-left: 4.5mm; }
+  li { margin-bottom: 0.7mm; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.9pt; }
+  td { border-top: 0.5pt solid #b9c3bb; padding: 1mm 3mm 1mm 0; vertical-align: top; }
+  td:first-child { font-weight: 650; width: 21%; }
+  footer { border-top: 0.5pt solid #b9c3bb; margin-top: 4mm; padding-top: 2mm; font-size: 8pt; color: #44584f; }
+  @media screen { html { background: #dcdccf; } body { margin-block: 8mm; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sahi Daam <span lang="ur">صحیح دام</span></h1>
+  <p>Digital Pakistan. Quaid's Vision, Today's Tech.<br>Problem 7: Fair prices and consumer rights</p>
+</header>
+
+<p class="plan">Check what your actual bag should cost in Lahore, in Urdu or English, before you pay.</p>
+<p>One-line plan. Replace it with the wording your organizers approved. Approved by: ____________</p>
+
+<div class="two">
+  <section>
+    <h2>Quaid's principle</h2>
+    <p>Honesty in trade and protection of the common citizen. <i>(organizers' wording)</i></p>
+    <h2>The problem</h2>
+    <p>Hoarding, price manipulation and unclear pricing of essential goods hurt ordinary families, who often cannot tell what a fair price is in their area. Lahore does publish a daily retail list, but as a scanned Urdu notice with per-kilo rates. At a stall, with 750 g in a bag, that is hard to use.</p>
+    <h2>Our solution</h2>
+    <p>Type the weight and the price you were asked. The app shows the difference for <b>that bag</b>, beside the dated official rate and a link to the notice. The seller gets a polite slip and a chance to correct it.</p>
+    <h2>Who benefits</h2>
+    <p>Households and shoppers, and honest shopkeepers, who can show that their price is fair.</p>
+  </section>
+  <section>
+    <div class="slip">
+      <p style="font-weight:650">Example: tomatoes, 750 g (sample prices)</p>
+      <div><span>At the shop, Rs 160 per kg</span><b>Rs 120</b></div>
+      <div class="rule"><span>On the list, Rs 120 per kg</span><b>Rs 90</b></div>
+      <div class="gap"><span>More for this bag</span><b>+Rs 30</b></div>
+    </div>
+    <h2>What the principle changed</h2>
+    <ul>
+      <li>The exact bag is compared, not a per-kilo headline.</li>
+      <li>Every rate shows its date and source. No listed rate means the app says so.</li>
+      <li>When a list has two grades, we use the higher rate, in the seller's favour.</li>
+      <li>The seller sees the slip before any report. We never call anyone dishonest.</li>
+      <li>Records stay on the shopper's device.</li>
+    </ul>
+  </section>
+</div>
+
+<h2>Working in the live demonstration</h2>
+<table>
+  <tr><td>Prices</td><td>130 retail rates from three Lahore notices, each checked against the notice. Search in English, Urdu or Roman Urdu.</td></tr>
+  <tr><td>Slip</td><td>Grams, kilos, dozens and packs, "per kg" or "whole bag", the working, and a bilingual page for the shopkeeper.</td></tr>
+  <tr><td>Shops</td><td>99 real Lahore shops by distance, Google Maps directions, and full-basket comparison from prices you saved.</td></tr>
+  <tr><td>Basket and budget</td><td>Running total, monthly budget in Lahore time, an overspend warning and one receipt per payment.</td></tr>
+  <tr><td>Scanners</td><td>Names common produce, and reads printed price, expiry and barcode from a pack. The shopper confirms everything.</td></tr>
+  <tr><td>Helper</td><td>Answers "Why Rs 30?" or "How many grams fit my budget?" by typing or voice, and only previews changes.</td></tr>
+  <tr><td>Reports</td><td>Bilingual evidence page with photo and cover-up tool. Saved or printed, never sent by the app.</td></tr>
+  <tr><td>Slow or no internet</td><td>After one visit and a download it works offline, scanners included.</td></tr>
+</table>
+
+<h2>Team</h2>
+<p>Team name: ______________________ &nbsp;&nbsp; Member 1: ______________________ &nbsp;&nbsp; Member 2: ______________________</p>
+
+<footer>Prices: Lahore district retail lists of 23 December 2026 and notification of 3 August 2026, lahore.punjab.gov.pk. Shops: OpenStreetMap contributors. This is a student prototype with no government partnership. Small recognition models help with scanning. All amounts come from ordinary arithmetic on the shopper's price and the dated list.</footer>
+</body>
+</html>

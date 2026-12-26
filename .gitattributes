@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.traineddata binary
+*.onnx binary
+*.wasm binary
+*.mp3 binary
+*.woff2 binary
+*.pdf binary
+*.avif binary
+*.webp binary
+*.jpg binary
+*.png binary

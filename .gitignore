@@ -1,0 +1,38 @@
+# Dependency and build output
+node_modules/
+dist/
+.cache/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+blob-report/
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.vercel/
+.netlify/
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.local
+credentials*.json
+service-account*.json
+
+# Original media, presentations and private planning files
+/assets-src/
+/presentation/
+MASTER_PROMPT.txt
+.taste-skill/
+.impeccable/
+~$*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
